@@ -67,7 +67,7 @@ node scripts/report_oversold.js          # list barang + kekurangan
 ```
 
 ## Catatan
-- Tombol URL edit: `https://www.zeatextile.cloud/edit-keluar/<id_transaksi>`.
+- Tombol URL edit: `https://zeatextile.it.com/edit-keluar/<id_transaksi>`.
   Bisa diubah via env `REPORT_BASE_URL`.
 - Jika `xlsx` tidak terpasang di server, script tetap jalan (hanya CSV).
 - Jalankan urutan ini SEBAGAI pembaca DB; jangan jalankan saat ada transaksi

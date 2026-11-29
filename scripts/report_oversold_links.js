@@ -2,7 +2,7 @@
  * Export link edit langsung per transaksi keluar yang menyebabkan oversold.
  * Output: scripts/output/oversold_links_<timestamp>.csv dan .xlsx
  * Kolom: ID Barang, Kode, Nama, Stok Yard/Rol, ID Transaksi Keluar, Tanggal,
- *        Yard, Rol, Link Edit (https://www.zeatextile.cloud/edit-keluar/<id>)
+ *        Yard, Rol, Link Edit (https://zeatextile.it.com/edit-keluar/<id>)
  * Usage: node scripts/report_oversold_links.js
  * Override DB: $env:DATABASE_URL='mysql://root:@localhost:3306/pos_db'
  */
@@ -24,7 +24,7 @@ try {
 }
 
 const ID_TOKO = Number(process.env.RECALC_TOKO || 1);
-const BASE_URL = process.env.REPORT_BASE_URL || 'https://www.zeatextile.cloud';
+const BASE_URL = process.env.REPORT_BASE_URL || 'https://zeatextile.it.com';
 
 const SQL = `
   SELECT d.id_barang, b.kd_barang, b.nama_barang, b.jml_yard, b.jml_rol,
